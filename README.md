@@ -20,7 +20,7 @@ I will join the **[Visual and Intelligent Systems Group (ViSYS)](https://drone.s
 | Project | Focus | Tech Stack |
 |---|---|---|
 | **[Diff-WorldFly](https://github.com/ryw-railway/Diff-WorldFly)** | Browser-based closed-loop UAV visual navigation & flight simulation in photorealistic 3D cities | `CesiumJS`, `Google 3D Tiles`, `DA360`, `YOPO` |
-| **[FLY_DRONE_330](https://github.com/ryw-railway/FLY_DRONE_330)** | Onboard autonomous UAV flight stack integrating LiDAR-inertial odometry, planning & PX4 control | `C++`, `ROS`, `FAST-LIO2`, `Mid-360`, `Diff-Planner`, `PX4` |
+| **[FLY_DRONE_330](https://github.com/ryw-railway/FLY_DRONE_330)** | Onboard autonomous UAV flight stack for GPS-denied SLAM navigation & obstacle avoidance ([Flight Demo](https://www.bilibili.com/video/BV1dFVK6CERg/)) | `C++`, `ROS`, `FAST-LIO2`, `Mid-360`, `Diff-Planner`, `PX4` |
 | **[OpenFly-Platform-Reproduction](https://github.com/ryw-railway/OpenFly-Platform-Reproduction)** | Local reproduction & paper review archive for UAV vision-language navigation (`OpenFly-Agent`) | `Python`, `C++`, `AirSim`, `VLN` |
 | **[dual-uav-screen-transport-sim](https://github.com/ryw-railway/dual-uav-screen-transport-sim)** | Dual-UAV rigid-payload cooperative slung-load transport modeling, control & visualization | `MATLAB`, `Python`, `Multi-UAV Control` |
 | **[graspm3-dexrep-rtx50](https://github.com/ryw-railway/graspm3-dexrep-rtx50)** | GraspM3 / DexRep dexterous hand grasping benchmark & RTX 50-series Isaac Gym evaluation | `Python`, `PyTorch`, `Isaac Gym` |
